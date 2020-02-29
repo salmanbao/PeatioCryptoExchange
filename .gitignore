@@ -43,7 +43,8 @@ tags
 .idea
 
 /vendor/bundle
-.env
 .ruby-version
 .DS_Store
 .agignore
+config.bat
+node_modules
